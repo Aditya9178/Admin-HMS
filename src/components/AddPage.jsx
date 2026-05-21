@@ -224,7 +224,7 @@ const AddPage = () => {
 
       if (form.imageFile) fd.append("image", form.imageFile);
 
-      const API_BASE = "http://https://backend-hms-focr.onrender.com:4000/api";
+      const API_BASE = "https://backend-hms-focr.onrender.com";
 
       const res = await fetch(`${API_BASE}/doctors`, {
         method: "POST",
